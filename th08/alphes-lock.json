@@ -4,7 +4,9 @@
   "target_id": "th08_100d",
   "executable": {
     "byte_length": 840704,
-    "sha256": "330FBDBF58A710829D65277B4F312CFBB38D5448B3DF523E79350B879213D924"
+    "sha256": "330FBDBF58A710829D65277B4F312CFBB38D5448B3DF523E79350B879213D924",
+    "file_name": "th08.exe",
+    "architecture": 32
   },
   "package_id": "alphes",
   "package_version": "0.1.0",
