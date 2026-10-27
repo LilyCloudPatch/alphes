@@ -10,8 +10,8 @@
   },
   "package_id": "alphes",
   "package_version": "0.1.0",
-  "content_version": "2026.1027.2",
-  "minimum_launcher_version": "0.1.13",
+  "content_version": "2026.1027.3",
+  "minimum_launcher_version": "0.1.14",
   "source": {
     "upstream": "DTM9025/DTM alphes; Dairi art; SuperChrim maintenance",
     "commit": "6d2e44fb6d6bfd9dcced2b5f8ab9b358e6547530",
@@ -663,26 +663,82 @@
       "source_archive_sha256": "ba5d5ce9aae4c3a97520a0a9deb572a0940da5692f7ffd5cd6c871c6f041d413",
       "native_sha256": "1951404610D2E3E72B4E5BDA78CB2B271C1698405F2FFEABEC08F7082540AD80",
       "rule": "th07-rgb565-opaque-whole-texture-v1"
+    },
+    {
+      "resource_path": "data/result/music.jpg",
+      "file": "result/music.jpg",
+      "file_bytes": 121475,
+      "file_sha256": "9fb66e94d88441cbcae1a0124a04047042bc0424b63ace617ca569c511e0c8d9",
+      "encoding": "jpeg",
+      "source_upstream_sha256": "4ea05056dc135a5ce2dcab874e12fc158fe55bc4e1b16d96bf6af9185cc37c1a",
+      "source_upstream_file": "music.jpg",
+      "source_snapshot": "upstream-snapshots/music.jpg",
+      "source_size": [
+        640,
+        480
+      ],
+      "original_sha256": "d3e12b5c14e49470b9f779049d8eb9028643b2cf4ecf801c7b4292a3e44a4548",
+      "original_bytes": 105832,
+      "original_width": 640,
+      "original_height": 480,
+      "original_x": 0,
+      "original_y": 0,
+      "original_format": "jpeg",
+      "source_archive": "music.jpg",
+      "source_archive_sha256": "d3e12b5c14e49470b9f779049d8eb9028643b2cf4ecf801c7b4292a3e44a4548",
+      "native_sha256": "33ADA5466326150ADB9F1A63C3D1FD84DC94451F7D83A5BE4A302A8A8B1E6A08",
+      "rule": "th07-baseline-jpeg-v1"
+    },
+    {
+      "resource_path": "data/result/result.jpg",
+      "file": "result/result.jpg",
+      "file_bytes": 139163,
+      "file_sha256": "6285f501f992d9d14ab1cacdb8395dffc74c9b78f9f4ca70acd28c8b20a11e71",
+      "encoding": "jpeg",
+      "source_upstream_sha256": "2d3b5fa860d9faa8921520c248e1e1ae45e487d4e25d6d39b2658ddb039185cc",
+      "source_upstream_file": "result.jpg",
+      "source_snapshot": "upstream-snapshots/result.jpg",
+      "source_size": [
+        640,
+        480
+      ],
+      "original_sha256": "8080611ce33e1e03e7597153ed48a7d63c27d2dfc90197041e6ddd9b90642aab",
+      "original_bytes": 124400,
+      "original_width": 640,
+      "original_height": 480,
+      "original_x": 0,
+      "original_y": 0,
+      "original_format": "jpeg",
+      "source_archive": "result.jpg",
+      "source_archive_sha256": "8080611ce33e1e03e7597153ed48a7d63c27d2dfc90197041e6ddd9b90642aab",
+      "native_sha256": "7DBAEB00F157A1B45560FA05E0950397CC13166BB43931A2710915FDC2D2C2A8",
+      "rule": "th07-baseline-jpeg-v1"
+    },
+    {
+      "resource_path": "data/title/title00.jpg",
+      "file": "title/title00.jpg",
+      "file_bytes": 156191,
+      "file_sha256": "524fcbc1d849bff9f54d1bc4e43fbd94646c00b82b083007d6a0d879bec171f3",
+      "encoding": "jpeg",
+      "source_upstream_sha256": "d5e0df2877a083b6f7e2e7aaab15d5443a8956ce2b9c704ced9321b61aa2ba93",
+      "source_upstream_file": "title00.jpg",
+      "source_snapshot": "upstream-snapshots/title00.jpg",
+      "source_size": [
+        640,
+        480
+      ],
+      "original_sha256": "27e08e964387df7f2edabdaf55ee8f2754924bf2243b70516759217508e2272d",
+      "original_bytes": 148321,
+      "original_width": 640,
+      "original_height": 480,
+      "original_x": 0,
+      "original_y": 0,
+      "original_format": "jpeg",
+      "source_archive": "title00.jpg",
+      "source_archive_sha256": "27e08e964387df7f2edabdaf55ee8f2754924bf2243b70516759217508e2272d",
+      "native_sha256": "9160543676578788C814055B1FB29CE65DAA56555980BD51EC10DE4E3CBD6878",
+      "rule": "th07-baseline-jpeg-v1"
     }
   ],
-  "deferred": [
-    {
-      "file": "music.jpg",
-      "sha256": "4EA05056DC135A5CE2DCAB874E12FC158FE55BC4E1B16D96BF6AF9185CC37C1A",
-      "byte_length": 108999,
-      "reason": "separate JPEG loader"
-    },
-    {
-      "file": "result.jpg",
-      "sha256": "2D3B5FA860D9FAA8921520C248E1E1AE45E487D4E25D6D39B2658DDB039185CC",
-      "byte_length": 124865,
-      "reason": "separate JPEG loader"
-    },
-    {
-      "file": "title00.jpg",
-      "sha256": "D5E0DF2877A083B6F7E2E7AAAB15D5443A8956CE2B9C704CED9321B61AA2BA93",
-      "byte_length": 133886,
-      "reason": "separate JPEG loader"
-    }
-  ]
+  "deferred": []
 }
