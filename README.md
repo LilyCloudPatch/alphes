@@ -10,7 +10,7 @@ TH08 已导入156张上游PNG对应的157张完整PNG，覆盖168个原纹理位
 保留上游设计所需的画布与裁片；全部完整原生像素已离线回读核对。
 独立标题的原生同步／异步加载及完整立绘、249裁片、108处有限位置／移动变化已离线验证。
 适配器保留原ANM字节及控制流；完整0.1.4候选的游戏实机尚待验收，不作为已发布包。
-th08/alphes-lock.json锁定图片，正常建包只读取本仓；适配器固定映射不在本仓交付。
+th08/package.json锁定图片，正常建包只读取本仓；适配器固定映射不在本仓交付。
 
 本仓维护经审核的游戏内立绘 PNG 与逐项锁，不是 plugins 集成发布仓。
 艺术由 Dairi 创作，上游打包维护者 DTM9025；不得将素材署名为 LilyPatch 创作。
@@ -25,11 +25,13 @@ Extra 复用第三/六关的 12 个纹理槽，共 112 次原上传。身体右�
 
 `face/enemy6/face06bs2.png` 与 `face/enemy6/face06lo.png` 在原版没有同名纹理，
 登记为排除项。上游另行修改 ANM/MSG 来实现的额外姿态不属于当前像素替换能力。
-TH15 锁为 th15/alphes-lock.json；正常构建只读取本仓，不直接读取 DTM 镜像。
-导入/签名组装入口在 LilyPatch/content/tools/alphes_images.py，DB 与测试证据只在
+TH15 声明为 th15/package.json；正常构建只读取本仓，不直接读取 DTM 镜像。
+导入入口在 LilyPatch/content/tools/alphes_images.py；通用签名组装入口为 LilyPatch/content/tools/package_source.py，DB 与测试证据只在
 LilyPatch/build/th15/alphes-review；私钥不进入本仓。
 
 素材使用依据沿用项目所有者提供并审核的 Dairi 素材利用規約，原文归档于
 LilyPatch/content/upstream-sync/dairi-usage-terms.ja.txt。该依据用于已审核的游戏内
 立绘替换包，不授权将素材单独作为自由素材集再分发。发布须保留 Dairi / DTM9025
 署名；TH14 与 TH15 分别实测，发布物不得包括游戏原始档案或上游可执行代码。
+
+四作均以 `<game-id>/package.json` 声明资源、guard、目标及依赖/冲突；格式为通用 `lilypatch.package-source.v1`，其他插件也可使用同一构建器。旧导入锁按原字节保存在各作 `import-evidence.json`，只作来源与派生核对，不是第二份可编辑建包声明。
