@@ -34,4 +34,4 @@ LilyPatch/content/upstream-sync/dairi-usage-terms.ja.txt。该依据用于已审
 立绘替换包，不授权将素材单独作为自由素材集再分发。发布须保留 Dairi / DTM9025
 署名；TH14 与 TH15 分别实测，发布物不得包括游戏原始档案或上游可执行代码。
 
-四作均以 `<game-id>/package.json` 声明资源、guard、目标及依赖/冲突；格式为通用 `lilypatch.package-source.v1`，其他插件也可使用同一构建器。旧导入锁按原字节保存在各作 `import-evidence.json`，只作来源与派生核对，不是第二份可编辑建包声明。
+四作均以 `<game-id>/package.json` 声明资源、guard、目标及依赖/冲突；格式为通用 `lilypatch.package-source.v1`，其他插件也可使用同一构建器。正常建包仅需package.json与其声明的图片。原导入/派生审核记录维护在LilyPatch/content/<game>/packages/alphes，不保留在本源仓，也不作为正常建包依赖。

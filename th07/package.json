@@ -797,10 +797,5 @@
     }
   ],
   "dependencies": [],
-  "conflicts": [],
-  "evidence": {
-    "file": "import-evidence.json",
-    "sha256": "360e9702a8eca5a535f58d0b4c5afad28c9a4b4e6e23c586728b6f94e571c691",
-    "byte_length": 31577
-  }
+  "conflicts": []
 }
