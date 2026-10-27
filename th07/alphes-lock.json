@@ -10,8 +10,8 @@
   },
   "package_id": "alphes",
   "package_version": "0.1.0",
-  "content_version": "2026.1027.1",
-  "minimum_launcher_version": "0.1.12",
+  "content_version": "2026.1027.2",
+  "minimum_launcher_version": "0.1.13",
   "source": {
     "upstream": "DTM9025/DTM alphes; Dairi art; SuperChrim maintenance",
     "commit": "6d2e44fb6d6bfd9dcced2b5f8ab9b358e6547530",
@@ -571,33 +571,101 @@
       "source_archive_sha256": "d89161c484bfd14993c21985cfd5c780ad3f5945f70dc74cb5b60d6232bdc63a",
       "native_sha256": "D52F5305217C4E21B9EF72F0BC1E54F8E30BCE13B45156CA50C981499AF8EF9D",
       "rule": "th07-native-sprite-auto-v1"
+    },
+    {
+      "resource_path": "data/eff00/eff08.png",
+      "file": "eff00/eff08.png",
+      "file_bytes": 88601,
+      "file_sha256": "4ad0a7be1ef84dd4ebb0cab2b684363c16cbb6833d6cc697916b2e02cdd4a64f",
+      "source_upstream_sha256": "c68c477cdc406224838070371a275a2be14c9b4c170eed46082866b81ffd6a74",
+      "source_snapshot": "upstream-snapshots/eff00/eff08.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "original_sha256": "ed11477c8829b23aa5883133b05921c1d8ea31b011d0ad790895b53b62d6a1b9",
+      "original_bytes": 131072,
+      "original_width": 256,
+      "original_height": 256,
+      "original_x": 0,
+      "original_y": 0,
+      "original_format": 3,
+      "source_archive": "eff08.anm",
+      "source_archive_sha256": "940fe920eac8c43c972c573cdd78149c7dcd23628b9d1431021c2a0c24e6a86a",
+      "native_sha256": "49A12F91C72E97C4AF53D294502333506B2FBFE5DFB4709C5A45CC0162FBA7FB",
+      "rule": "th07-rgb565-opaque-whole-texture-v1"
+    },
+    {
+      "resource_path": "data/image/loading.png",
+      "file": "image/loading.png",
+      "file_bytes": 198803,
+      "file_sha256": "54718b9a040f8b1103d127dcf80f34fa92705c399ebf78d8f917259e6d4681d4",
+      "source_upstream_sha256": "0f44bbbad27b3f4d48273f140bd09edd84bdea14abdccc2b8b61e5a50fd41ee2",
+      "source_snapshot": "upstream-snapshots/image/loading.png",
+      "source_size": [
+        512,
+        512
+      ],
+      "original_sha256": "4196962ed7731ede71d726f299923ea31a875ca8611f5023b02211eaf29e477f",
+      "original_bytes": 524288,
+      "original_width": 512,
+      "original_height": 512,
+      "original_x": 0,
+      "original_y": 0,
+      "original_format": 3,
+      "source_archive": "loading.anm",
+      "source_archive_sha256": "2dde716b9ac5e539f47859f246f1473f01cbeb28e0e933f416cad076105cb0e8",
+      "native_sha256": "9B1893905AA39EFC7EBD14A83561F285051A981E4DB5843FF16B4B14ED92A8D7",
+      "rule": "th07-rgb565-opaque-whole-texture-v1"
+    },
+    {
+      "resource_path": "data/image/loading2.png",
+      "file": "image/loading2.png",
+      "file_bytes": 199160,
+      "file_sha256": "ad17b0dab8cac0e67d22e62477891e07774750b097e97145d4bd806f1adfa0d5",
+      "source_upstream_sha256": "6b1d5fa7eee2f868b27fe8391018b90323e0d758e23f7373ee9ba17f1dacdbf4",
+      "source_snapshot": "upstream-snapshots/image/loading2.png",
+      "source_size": [
+        512,
+        512
+      ],
+      "original_sha256": "576e7793ded7aeb1403a759ba3c926a61cbfbeaa31c16416eb50db164c583f1d",
+      "original_bytes": 524288,
+      "original_width": 512,
+      "original_height": 512,
+      "original_x": 0,
+      "original_y": 0,
+      "original_format": 3,
+      "source_archive": "loading2.anm",
+      "source_archive_sha256": "4430ea23fafdf3b007687d61553424bc63395d858758aca2f2d8a46b406b2721",
+      "native_sha256": "8812370F7734CD5CD653F7193B0C05E03FEE48F73EDD83042E61307807891320",
+      "rule": "th07-rgb565-opaque-whole-texture-v1"
+    },
+    {
+      "resource_path": "data/image/loading3.png",
+      "file": "image/loading3.png",
+      "file_bytes": 208056,
+      "file_sha256": "0502f3ffb64a9231530de2b8a57f8d2471676c059681d6981486cb99826f118f",
+      "source_upstream_sha256": "bd4f1701dfb177fc04d94cc63bb07b7f148ddf4f796ae08553691c252ef24f05",
+      "source_snapshot": "upstream-snapshots/image/loading3.png",
+      "source_size": [
+        512,
+        512
+      ],
+      "original_sha256": "8d00e8ba0fc7ceee210e00af7a17918b68df0b3e7f765cf7c29777b276070d67",
+      "original_bytes": 524288,
+      "original_width": 512,
+      "original_height": 512,
+      "original_x": 0,
+      "original_y": 0,
+      "original_format": 3,
+      "source_archive": "loading3.anm",
+      "source_archive_sha256": "ba5d5ce9aae4c3a97520a0a9deb572a0940da5692f7ffd5cd6c871c6f041d413",
+      "native_sha256": "1951404610D2E3E72B4E5BDA78CB2B271C1698405F2FFEABEC08F7082540AD80",
+      "rule": "th07-rgb565-opaque-whole-texture-v1"
     }
   ],
   "deferred": [
-    {
-      "file": "data/eff00/eff08.png",
-      "sha256": "C68C477CDC406224838070371A275A2BE14C9B4C170EED46082866B81FFD6A74",
-      "byte_length": 127093,
-      "reason": "separate RGB565 terminal"
-    },
-    {
-      "file": "data/image/loading.png",
-      "sha256": "0F44BBBAD27B3F4D48273F140BD09EDD84BDEA14ABDCCC2B8B61E5A50FD41EE2",
-      "byte_length": 130613,
-      "reason": "separate RGB565 terminal"
-    },
-    {
-      "file": "data/image/loading2.png",
-      "sha256": "6B1D5FA7EEE2F868B27FE8391018B90323E0D758E23F7373EE9BA17F1DACDBF4",
-      "byte_length": 125551,
-      "reason": "separate RGB565 terminal"
-    },
-    {
-      "file": "data/image/loading3.png",
-      "sha256": "BD4F1701DFB177FC04D94CC63BB07B7F148DDF4F796AE08553691C252EF24F05",
-      "byte_length": 129009,
-      "reason": "separate RGB565 terminal"
-    },
     {
       "file": "music.jpg",
       "sha256": "4EA05056DC135A5CE2DCAB874E12FC158FE55BC4E1B16D96BF6AF9185CC37C1A",
