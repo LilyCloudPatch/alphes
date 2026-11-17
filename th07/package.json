@@ -9,8 +9,8 @@
   },
   "package_id": "alphes",
   "package_version": "0.1.0",
-  "content_version": "2026.1027.3",
-  "minimum_launcher_version": "0.1.14",
+  "content_version": "2026.1117.1",
+  "minimum_launcher_version": "0.1.24",
   "payload_kind": "images",
   "resources": [
     {
@@ -702,8 +702,8 @@
     {
       "resource_path": "data/title/sl_pl00.png",
       "file": "title/sl_pl00.png",
-      "sha256": "1df00f4c5d4fc84fa8c88795c28b7a942de2e424e82b1c3542be29682278f70c",
-      "byte_length": 237094,
+      "sha256": "83d1eb3463cf96d88d98b05c02ff97b40e5a563649a7866934823109339d5274",
+      "byte_length": 133432,
       "source_encoding": "png",
       "guard": {
         "sha256": "1a5aa1a76364d952298a57cfa627ff9afc67c7fed9267633077169c2a32ce076",
@@ -728,8 +728,8 @@
     {
       "resource_path": "data/title/sl_pl01.png",
       "file": "title/sl_pl01.png",
-      "sha256": "9b73f77d413b911211f24f3a588c97a81965dd1f3e2e03ed537a17b689c357a6",
-      "byte_length": 251373,
+      "sha256": "1086ef2140211a1c85d1bc7ca134edec4b61708f6ed35f8e83d0b702cf0cd46a",
+      "byte_length": 134238,
       "source_encoding": "png",
       "guard": {
         "sha256": "03b2e70ff69e8d3e5657ea1e9419607ae2cae2a14153b1cb593d8cbdeb2b1c44",
@@ -754,8 +754,8 @@
     {
       "resource_path": "data/title/sl_pl02.png",
       "file": "title/sl_pl02.png",
-      "sha256": "bec118eb69cdaef2afc557a0f0560cb53423d30f9cdd953ecfbc1e69e5192502",
-      "byte_length": 235716,
+      "sha256": "72666e52dae7270e6db8ff0f74b2aa881a44e5b62f5d0e8bd2b952e052d12251",
+      "byte_length": 114112,
       "source_encoding": "png",
       "guard": {
         "sha256": "94e03dafc19e46bef2f597e18896ee3171a75269f632e0a6de5d8b5c5fbba11f",
