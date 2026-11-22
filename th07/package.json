@@ -8,17 +8,17 @@
     "architecture": 32
   },
   "package_id": "alphes",
-  "package_version": "0.2.0",
-  "content_version": "2026.1122.1",
-  "minimum_launcher_version": "0.1.27",
+  "package_version": "0.2.1",
+  "content_version": "2026.1122.2",
+  "minimum_launcher_version": "0.1.28",
   "payload_kind": "images",
   "resources": [
     {
       "resource_path": "data/eff00/eff08.png",
       "file": "eff00/eff08.png",
-      "sha256": "4ad0a7be1ef84dd4ebb0cab2b684363c16cbb6833d6cc697916b2e02cdd4a64f",
-      "byte_length": 88601,
-      "source_encoding": "png",
+      "sha256": "c68c477cdc406224838070371a275a2be14c9b4c170eed46082866b81ffd6a74",
+      "byte_length": 127093,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "ed11477c8829b23aa5883133b05921c1d8ea31b011d0ad790895b53b62d6a1b9",
         "byte_length": 131072
@@ -588,9 +588,9 @@
     {
       "resource_path": "data/image/loading.png",
       "file": "image/loading.png",
-      "sha256": "54718b9a040f8b1103d127dcf80f34fa92705c399ebf78d8f917259e6d4681d4",
-      "byte_length": 198803,
-      "source_encoding": "png",
+      "sha256": "0f44bbbad27b3f4d48273f140bd09edd84bdea14abdccc2b8b61e5a50fd41ee2",
+      "byte_length": 130613,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "4196962ed7731ede71d726f299923ea31a875ca8611f5023b02211eaf29e477f",
         "byte_length": 524288
@@ -598,7 +598,7 @@
       "image": {
         "width": 512,
         "height": 512,
-        "mode": "RGBA",
+        "mode": "P",
         "opaque": true,
         "channel_quantum": 1
       },
@@ -614,9 +614,9 @@
     {
       "resource_path": "data/image/loading2.png",
       "file": "image/loading2.png",
-      "sha256": "ad17b0dab8cac0e67d22e62477891e07774750b097e97145d4bd806f1adfa0d5",
-      "byte_length": 199160,
-      "source_encoding": "png",
+      "sha256": "6b1d5fa7eee2f868b27fe8391018b90323e0d758e23f7373ee9ba17f1dacdbf4",
+      "byte_length": 125551,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "576e7793ded7aeb1403a759ba3c926a61cbfbeaa31c16416eb50db164c583f1d",
         "byte_length": 524288
@@ -624,7 +624,7 @@
       "image": {
         "width": 512,
         "height": 512,
-        "mode": "RGBA",
+        "mode": "P",
         "opaque": true,
         "channel_quantum": 1
       },
@@ -640,9 +640,9 @@
     {
       "resource_path": "data/image/loading3.png",
       "file": "image/loading3.png",
-      "sha256": "0502f3ffb64a9231530de2b8a57f8d2471676c059681d6981486cb99826f118f",
-      "byte_length": 208056,
-      "source_encoding": "png",
+      "sha256": "bd4f1701dfb177fc04d94cc63bb07b7f148ddf4f796ae08553691c252ef24f05",
+      "byte_length": 129009,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "8d00e8ba0fc7ceee210e00af7a17918b68df0b3e7f765cf7c29777b276070d67",
         "byte_length": 524288
@@ -650,7 +650,7 @@
       "image": {
         "width": 512,
         "height": 512,
-        "mode": "RGBA",
+        "mode": "P",
         "opaque": true,
         "channel_quantum": 1
       },
