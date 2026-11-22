@@ -8,9 +8,9 @@
     "architecture": 32
   },
   "package_id": "alphes",
-  "package_version": "0.1.0",
-  "content_version": "2026.1117.1",
-  "minimum_launcher_version": "0.1.24",
+  "package_version": "0.2.0",
+  "content_version": "2026.1122.1",
+  "minimum_launcher_version": "0.1.27",
   "payload_kind": "images",
   "resources": [
     {
@@ -42,9 +42,9 @@
     {
       "resource_path": "data/face/marisa/face_mr00.png",
       "file": "face/marisa/face_mr00.png",
-      "sha256": "5127763195e8a02f0b8e57643acc0bae0ffb48c323b95c0d94035b97fc51e8ee",
-      "byte_length": 242325,
-      "source_encoding": "png",
+      "sha256": "d76b0658c9c9960f258dc9b4ade13a125686f74f2ecfe4be29453759cfc3734f",
+      "byte_length": 236358,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "16c46bed108a3da74e1893f1944de5b4e73243f9c90c5420ed50a7e274c3a9fe",
         "byte_length": 1048576
@@ -68,9 +68,9 @@
     {
       "resource_path": "data/face/marisa/face_mr01.png",
       "file": "face/marisa/face_mr01.png",
-      "sha256": "e6c28446b3dca665b1469b85c019866c80eea21959deb10d4b367943393aa327",
-      "byte_length": 150201,
-      "source_encoding": "png",
+      "sha256": "649292541e19c42d6cf4259e4a032b7e955c457c62e3fab0e32e44cb511df6ed",
+      "byte_length": 116076,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "573e489268c763b35b4cfca58c4bf2848726f8e213de8a5474b7375c40d4d374",
         "byte_length": 1048576
@@ -94,9 +94,9 @@
     {
       "resource_path": "data/face/reimu/face_rm00.png",
       "file": "face/reimu/face_rm00.png",
-      "sha256": "0cc1efe5f424863e0dd17cde886738229a109b1b81749fd560d75acbe791401b",
-      "byte_length": 182994,
-      "source_encoding": "png",
+      "sha256": "e0cd9e32b0dc77a5ae260971c74cefc735bdcd0f5f8fb54ab832b3d259a2614d",
+      "byte_length": 180125,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "90339e3eef8f74504aafd3a8f98e51e5370fb4dc0b6971b6fe19c4ddd7308805",
         "byte_length": 1048576
@@ -120,9 +120,9 @@
     {
       "resource_path": "data/face/reimu/face_rm01.png",
       "file": "face/reimu/face_rm01.png",
-      "sha256": "6774c85fdfa5f4c977e06841a729a97a483d5b0d6cf55069f02d3c867d2b0f28",
-      "byte_length": 203430,
-      "source_encoding": "png",
+      "sha256": "ddea94dedb6d525409261186e07ab059a0d960924f13f2b04d49e0c4e2658e32",
+      "byte_length": 171468,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "123e37706433c0fd0f83c44a13b69d1f0e2dde19c52734dce9af192d536d3619",
         "byte_length": 1048576
@@ -146,9 +146,9 @@
     {
       "resource_path": "data/face/sakuya/face_sk00.png",
       "file": "face/sakuya/face_sk00.png",
-      "sha256": "c715857cda2f7035d4f211bebba35c57d140ce5200c7e53511e329c19803a4b0",
-      "byte_length": 135178,
-      "source_encoding": "png",
+      "sha256": "7564fbb0aae0377c1b1b2ada5034a087103c49ff1c498bb8d4c74191c146f044",
+      "byte_length": 130748,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "c2aebbd89daac33f081864a655439cf9931f8f1d175285f9444e179e2eb43fba",
         "byte_length": 1048576
@@ -172,9 +172,9 @@
     {
       "resource_path": "data/face/sakuya/face_sk01.png",
       "file": "face/sakuya/face_sk01.png",
-      "sha256": "b3a4e074384db04c8ed0057a8e3df503106c0247af33c85ab4a376b72609af0d",
-      "byte_length": 160761,
-      "source_encoding": "png",
+      "sha256": "12e14afbf556bde9cf950f3280b28e87179b15fec3322b3377b957bb765f8920",
+      "byte_length": 127781,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "65ba68e70550075f89c1d984cf638972b9e38d4bc809a6b84fa28dcbf17c0607",
         "byte_length": 1048576
@@ -198,9 +198,9 @@
     {
       "resource_path": "data/face/st01/face_01_00.png",
       "file": "face/st01/face_01_00.png",
-      "sha256": "c34f43dfc12efddc49453ff821c5b03be6c9a1bce6059471104f06bfc5228cfc",
-      "byte_length": 277499,
-      "source_encoding": "png",
+      "sha256": "8c38b2990957ad9482e99a67ff16cdbbff347855c054d09150cf54776a31bd32",
+      "byte_length": 275539,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "0f4cd6d20a569d52cf46577bd3b500d807b0df09b3aad7694807e944c84701b2",
         "byte_length": 1048576
@@ -224,9 +224,9 @@
     {
       "resource_path": "data/face/st02/face_02_00.png",
       "file": "face/st02/face_02_00.png",
-      "sha256": "6ed86b4773e8b8cbb20529a90360df39d03c3495926b23d12d5e40a2244e78f6",
-      "byte_length": 260575,
-      "source_encoding": "png",
+      "sha256": "7237b5d9cc9ff7dacad5567b63d8ee6d55a373228c26f7ae303173e4be235f71",
+      "byte_length": 261441,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "ba9d5dbac71ae7e984ebf8fba5881b45839675502b0f2571572dc935cc292ce7",
         "byte_length": 1048576
@@ -250,9 +250,9 @@
     {
       "resource_path": "data/face/st03/face_03_00.png",
       "file": "face/st03/face_03_00.png",
-      "sha256": "7154f9160f8e636cc28a2268e154bd3112862ba1cf87f16531be07ffc30c6e99",
-      "byte_length": 210078,
-      "source_encoding": "png",
+      "sha256": "ac9b9ab9895ee8be4001d24f2e71b329c5a51c8204747aa31ad7d095327b8a60",
+      "byte_length": 206726,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "7a51f357fb3596f5fe4ddaff5697070d81c83ec6fdc6c563a638efef01723f52",
         "byte_length": 1048576
@@ -276,9 +276,9 @@
     {
       "resource_path": "data/face/st04/face_04_00.png",
       "file": "face/st04/face_04_00.png",
-      "sha256": "eaca976b504272174aec45c27d8b0915a9cba1982b2299d64559b15c156dfc4e",
-      "byte_length": 180097,
-      "source_encoding": "png",
+      "sha256": "d8152f0f8cbf052fd7d752c355a4b896ba01db602094d99d9759fcbe80006449",
+      "byte_length": 177637,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "3b78642cfb8e2fc75a3f5c0f20dfe9b832067e5f544295a7a6acd5f495ee8b65",
         "byte_length": 1048576
@@ -302,9 +302,9 @@
     {
       "resource_path": "data/face/st04/face_04_01.png",
       "file": "face/st04/face_04_01.png",
-      "sha256": "b9f737e21fb9e1b1358c4e45b81beb1d151adea29f0a41ff89bb995a6bfb9a2c",
-      "byte_length": 330819,
-      "source_encoding": "png",
+      "sha256": "cc2e817d97d5986f7c543cafd230c903f1bbbebf82ed0dd37071ee48bc0ea848",
+      "byte_length": 328131,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "72577a2ab97329abccd4e1f99431b8c55f6779331467da1b2b975b1786322568",
         "byte_length": 1048576
@@ -328,9 +328,9 @@
     {
       "resource_path": "data/face/st04/face_04_02.png",
       "file": "face/st04/face_04_02.png",
-      "sha256": "4f2f3669215ff49792ced1cc9bd7c31813f46f1cf1cd20b61481fe7f1e885c3f",
-      "byte_length": 345792,
-      "source_encoding": "png",
+      "sha256": "0b73f766be868ef228144a273ed886b3fac3a45d459352ef607af7704bb68b1c",
+      "byte_length": 338714,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "229344036d77f6e1298c53b69f92d572a71e0fa99a29a68ae1b988cb483f3eb2",
         "byte_length": 1048576
@@ -354,9 +354,9 @@
     {
       "resource_path": "data/face/st05/face_05_00.png",
       "file": "face/st05/face_05_00.png",
-      "sha256": "c65ed2b52129219d0f8daa117abdd618da72d6d5e9eff81e7bdcd9b82b7edeb2",
-      "byte_length": 245901,
-      "source_encoding": "png",
+      "sha256": "3a81ab1035446204104a14efe9b3d06684bc55ee3db07b423e30c63749f083f3",
+      "byte_length": 247036,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "79bcd47a089f3188c9d568345640a5358ba7e06fd180c82fe4aae845216c1d76",
         "byte_length": 1048576
@@ -380,9 +380,9 @@
     {
       "resource_path": "data/face/st05/face_05_01.png",
       "file": "face/st05/face_05_01.png",
-      "sha256": "24ca2166bcff1b53e625b223450972bd7a3ea2c53a1b06e97096b6654585d152",
-      "byte_length": 232053,
-      "source_encoding": "png",
+      "sha256": "47c5858144e90ee7d1047650a4e9fd1e9963e32f5981619b312f48570f17360a",
+      "byte_length": 235336,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "d9a1f43162d93a68bfd306a09edad9be6614e4f1210e421ad60f1728ce581fe6",
         "byte_length": 1048576
@@ -406,9 +406,9 @@
     {
       "resource_path": "data/face/st06/face_06_00.png",
       "file": "face/st06/face_06_00.png",
-      "sha256": "af5bea6d797e0d14562db972deafe88258b009ed51994a14549744ff1c4aa456",
-      "byte_length": 194579,
-      "source_encoding": "png",
+      "sha256": "5fa0b048a67e468e0226b9da5eb5d71a961985e4d2a3666ba3c91626525eb09c",
+      "byte_length": 205586,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "7a2fa725fbac2515c49ef10724da8a73889fec6ce9484b32e12027736e16106d",
         "byte_length": 1048576
@@ -432,9 +432,9 @@
     {
       "resource_path": "data/face/st06/face_06_01.png",
       "file": "face/st06/face_06_01.png",
-      "sha256": "01358f9bf8ab66f2102367972762f7b1133c9d347874dc09022377f43946bdee",
-      "byte_length": 201674,
-      "source_encoding": "png",
+      "sha256": "98b8a9b8aca39594f7faecee06acc02ccda4c69bb788872599c9080790bb95da",
+      "byte_length": 212166,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "479e7fafc50d1f3c61284b006be6cc2a575177c267c0d052cc16bc5ca3d8b6d7",
         "byte_length": 1048576
@@ -458,9 +458,9 @@
     {
       "resource_path": "data/face/st07/face_07_01.png",
       "file": "face/st07/face_07_01.png",
-      "sha256": "aad40fe233b8ca708d5a8fa3509d937e429a0ed5380dbbce4b600936542e0ca7",
-      "byte_length": 311596,
-      "source_encoding": "png",
+      "sha256": "9ed9aa43869a02a18aac985b17503ffebd11779efa6e3c592d08cbca199ff066",
+      "byte_length": 315487,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "4d9d1ae4e4f45742eef30be190c786f01ce6d4ea7d9cc45bafd009fba127233f",
         "byte_length": 1048576
@@ -484,9 +484,9 @@
     {
       "resource_path": "data/face/st07/face_07_02.png",
       "file": "face/st07/face_07_02.png",
-      "sha256": "2e5642fc9db923f1bdc424ce9d2c49978210d9c19122862bd47f189427f5ea3e",
-      "byte_length": 310746,
-      "source_encoding": "png",
+      "sha256": "9451d36e37c63f6b5493ced03840e8dfe05a86c4534ec1e395583b36c4c7a5bb",
+      "byte_length": 310381,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "6121b92d3d7695f8d93bdff38bc4d069988325ad5e117b54553bb072d5a89635",
         "byte_length": 1048576
@@ -510,9 +510,9 @@
     {
       "resource_path": "data/face/st08/face_08_00.png",
       "file": "face/st08/face_08_00.png",
-      "sha256": "4fc52b6f91d084069e10830843bb27c98240e0b21314a7687e1015d20d6ce78e",
-      "byte_length": 178027,
-      "source_encoding": "png",
+      "sha256": "88efa5f83c69f957e312839f85dfc4cf1293edb488fc9f47361c5f6808c693ec",
+      "byte_length": 172576,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "2b030d366ab831324a33bccdd5e6526e3eeb88b0e8ec9fb2806b9c5220fbc6dd",
         "byte_length": 1048576
@@ -536,9 +536,9 @@
     {
       "resource_path": "data/face/st08/face_08_01.png",
       "file": "face/st08/face_08_01.png",
-      "sha256": "93f0b4ec48c47a81f1b1e7e3b08c8f3b508c472f050089ef8a2b62b22dfa3aaa",
-      "byte_length": 177773,
-      "source_encoding": "png",
+      "sha256": "5ff860ac5e9ebbd806c2a9f426ed1cbe1667f25526e22dc91f18d42080b9bfde",
+      "byte_length": 172319,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "3282548734a75055af56984f219bae8bafa40fc945ffab34bb03ba0cc4155aca",
         "byte_length": 1048576
@@ -562,9 +562,9 @@
     {
       "resource_path": "data/face/st08/face_08_02.png",
       "file": "face/st08/face_08_02.png",
-      "sha256": "f54678d2d10a673a2b3448c39e7ff25cb5ab7c6dea04702a8e5609a0c3ff5848",
-      "byte_length": 188319,
-      "source_encoding": "png",
+      "sha256": "fed32314312798c39d1dc4bfb2697ce4fa799b9af42762f849fc9d30758199a3",
+      "byte_length": 183104,
+      "source_encoding": "png-sprites-v1",
       "guard": {
         "sha256": "127dfbde561629f6cde94629ec4aea7e3ff4a7c265dee43c243960f71d9ec401",
         "byte_length": 1048576
