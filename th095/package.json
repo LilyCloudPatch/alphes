@@ -1,0 +1,539 @@
+{
+  "schema": "lilypatch.package-source.v1",
+  "game_id": "th095",
+  "target_id": "th095_0102a",
+  "executable": {
+    "file_name": "th095.exe",
+    "sha256": "bb54f6fc54f0eeffaec416ca9f64aef32b5f59b7427fa5a6579f6538e0eddc07",
+    "architecture": 32
+  },
+  "package_id": "alphes",
+  "package_version": "0.1.0",
+  "content_version": "2026.1206.1",
+  "minimum_launcher_version": "0.2.4",
+  "payload_kind": "images",
+  "resources": [
+    {
+      "resource_path": "data/player00/fc00.png",
+      "file": "player00/fc00.png",
+      "sha256": "7580291393088afaf90ca30e004e78cd3d63499110da4962767534b9d4336d65",
+      "byte_length": 72693,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "4d997d72c98b26311c80094546fd3a5f5a704fc93ba8881e043ca4e8c2e9fe2a",
+        "byte_length": 262144
+      },
+      "image": {
+        "width": 256,
+        "height": 256,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "4d997d72c98b26311c80094546fd3a5f5a704fc93ba8881e043ca4e8c2e9fe2a",
+          "byte_length": 262144,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc00b.png",
+      "file": "player00/fc00b.png",
+      "sha256": "a1acfa622636aefb31a9b17bf68f033b51aa30aacad5538d2c0400ee48e0f633",
+      "byte_length": 15987,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+        "byte_length": 65536
+      },
+      "image": {
+        "width": 256,
+        "height": 64,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+          "byte_length": 65536,
+          "width": 256,
+          "height": 64
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc01.png",
+      "file": "player00/fc01.png",
+      "sha256": "760b3180fa244c79ac0db6e2084830958bda90765daa15363cf36a769f84c3fb",
+      "byte_length": 72726,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "032ca2264780b7121719cf354e778f81980dbc5d42b7c1e3704c8a10b00e1e33",
+        "byte_length": 262144
+      },
+      "image": {
+        "width": 256,
+        "height": 256,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "032ca2264780b7121719cf354e778f81980dbc5d42b7c1e3704c8a10b00e1e33",
+          "byte_length": 262144,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc01b.png",
+      "file": "player00/fc01b.png",
+      "sha256": "a1acfa622636aefb31a9b17bf68f033b51aa30aacad5538d2c0400ee48e0f633",
+      "byte_length": 15987,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+        "byte_length": 65536
+      },
+      "image": {
+        "width": 256,
+        "height": 64,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+          "byte_length": 65536,
+          "width": 256,
+          "height": 64
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc02.png",
+      "file": "player00/fc02.png",
+      "sha256": "4d1f86dc6a54ae5a4764c77b26efc365fe13fe841403f840fc3a3a148549327b",
+      "byte_length": 72573,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "6947128017564f0cb2379a32f38b13e2de8b7590ef1b28658f600929d25907c8",
+        "byte_length": 262144
+      },
+      "image": {
+        "width": 256,
+        "height": 256,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "6947128017564f0cb2379a32f38b13e2de8b7590ef1b28658f600929d25907c8",
+          "byte_length": 262144,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc02b.png",
+      "file": "player00/fc02b.png",
+      "sha256": "a1acfa622636aefb31a9b17bf68f033b51aa30aacad5538d2c0400ee48e0f633",
+      "byte_length": 15987,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+        "byte_length": 65536
+      },
+      "image": {
+        "width": 256,
+        "height": 64,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+          "byte_length": 65536,
+          "width": 256,
+          "height": 64
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc03.png",
+      "file": "player00/fc03.png",
+      "sha256": "abb00c41ac4fadfa97856cb63ef6892e93531e6b9bed75b38be294b8d79279e1",
+      "byte_length": 72528,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "e6ab79f5375f640912d801a95629d20f852bfe235cb3ff96b32888ada37dadd2",
+        "byte_length": 262144
+      },
+      "image": {
+        "width": 256,
+        "height": 256,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "e6ab79f5375f640912d801a95629d20f852bfe235cb3ff96b32888ada37dadd2",
+          "byte_length": 262144,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc03b.png",
+      "file": "player00/fc03b.png",
+      "sha256": "a1acfa622636aefb31a9b17bf68f033b51aa30aacad5538d2c0400ee48e0f633",
+      "byte_length": 15987,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+        "byte_length": 65536
+      },
+      "image": {
+        "width": 256,
+        "height": 64,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+          "byte_length": 65536,
+          "width": 256,
+          "height": 64
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc04.png",
+      "file": "player00/fc04.png",
+      "sha256": "63b41bb2a77bd98d247ae3947fc8492e09440cef52629a44121dff1610e959ee",
+      "byte_length": 72230,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "3430d98ae3f21e8b223768c4eee941228728e0b3a9169be7f0c3e0a59cd649ac",
+        "byte_length": 262144
+      },
+      "image": {
+        "width": 256,
+        "height": 256,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "3430d98ae3f21e8b223768c4eee941228728e0b3a9169be7f0c3e0a59cd649ac",
+          "byte_length": 262144,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc04b.png",
+      "file": "player00/fc04b.png",
+      "sha256": "a1acfa622636aefb31a9b17bf68f033b51aa30aacad5538d2c0400ee48e0f633",
+      "byte_length": 15987,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+        "byte_length": 65536
+      },
+      "image": {
+        "width": 256,
+        "height": 64,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+          "byte_length": 65536,
+          "width": 256,
+          "height": 64
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc05.png",
+      "file": "player00/fc05.png",
+      "sha256": "33641257fb01bda388eb7893a36a6de574b2946f0046eb38074583a8f2bc44d4",
+      "byte_length": 72493,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "6da01936bde1911bb52a4dcbee31c746cecc7018191dd69ac941d4d851f19747",
+        "byte_length": 262144
+      },
+      "image": {
+        "width": 256,
+        "height": 256,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "6da01936bde1911bb52a4dcbee31c746cecc7018191dd69ac941d4d851f19747",
+          "byte_length": 262144,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc05b.png",
+      "file": "player00/fc05b.png",
+      "sha256": "a1acfa622636aefb31a9b17bf68f033b51aa30aacad5538d2c0400ee48e0f633",
+      "byte_length": 15987,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+        "byte_length": 65536
+      },
+      "image": {
+        "width": 256,
+        "height": 64,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+          "byte_length": 65536,
+          "width": 256,
+          "height": 64
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc06.png",
+      "file": "player00/fc06.png",
+      "sha256": "b1b6fa50242978b2ba7ee670ee7abf1d3754d8a6fea491b8f0989a8a127b6af4",
+      "byte_length": 72518,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "c2dbfba6a253afef22cddadc8723f86a48d0109355de46f9e7a0d6abe0e76aac",
+        "byte_length": 262144
+      },
+      "image": {
+        "width": 256,
+        "height": 256,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "c2dbfba6a253afef22cddadc8723f86a48d0109355de46f9e7a0d6abe0e76aac",
+          "byte_length": 262144,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc06b.png",
+      "file": "player00/fc06b.png",
+      "sha256": "a1acfa622636aefb31a9b17bf68f033b51aa30aacad5538d2c0400ee48e0f633",
+      "byte_length": 15987,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+        "byte_length": 65536
+      },
+      "image": {
+        "width": 256,
+        "height": 64,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+          "byte_length": 65536,
+          "width": 256,
+          "height": 64
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc07.png",
+      "file": "player00/fc07.png",
+      "sha256": "436cba58e864c1e4c56bd444d5e4b60b994f98a7855d850d90357658b085bed9",
+      "byte_length": 73001,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "62edba324652097ee7cbc9e610884f9a73b74861028db34fd850b69a7ad70cf0",
+        "byte_length": 262144
+      },
+      "image": {
+        "width": 256,
+        "height": 256,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "62edba324652097ee7cbc9e610884f9a73b74861028db34fd850b69a7ad70cf0",
+          "byte_length": 262144,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc07b.png",
+      "file": "player00/fc07b.png",
+      "sha256": "a1acfa622636aefb31a9b17bf68f033b51aa30aacad5538d2c0400ee48e0f633",
+      "byte_length": 15987,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+        "byte_length": 65536
+      },
+      "image": {
+        "width": 256,
+        "height": 64,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "30f1f671e981322267b60cb29900c4da2db6499e772c34ace1cb4de76fad094e",
+          "byte_length": 65536,
+          "width": 256,
+          "height": 64
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc08.png",
+      "file": "player00/fc08.png",
+      "sha256": "d00eecd6981a91192a40d1d1acdb4942e3ddf626adec3f75caf07f499f4e5e61",
+      "byte_length": 72363,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "ee75dfc2f18d239775d3d6db2c5bd8fb7209c820593e28b4858cc228ac704113",
+        "byte_length": 262144
+      },
+      "image": {
+        "width": 256,
+        "height": 256,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "ee75dfc2f18d239775d3d6db2c5bd8fb7209c820593e28b4858cc228ac704113",
+          "byte_length": 262144,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "resource_path": "data/player00/fc08b.png",
+      "file": "player00/fc08b.png",
+      "sha256": "a1acfa622636aefb31a9b17bf68f033b51aa30aacad5538d2c0400ee48e0f633",
+      "byte_length": 15987,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "b1c1cbaf61a9124e1105d4b49e002e7011deafe738336100e6bd79804982bfa8",
+        "byte_length": 65536
+      },
+      "image": {
+        "width": 256,
+        "height": 64,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "b1c1cbaf61a9124e1105d4b49e002e7011deafe738336100e6bd79804982bfa8",
+          "byte_length": 65536,
+          "width": 256,
+          "height": 64
+        }
+      ]
+    },
+    {
+      "resource_path": "data/title/title00a.png",
+      "file": "title/title00a.png",
+      "sha256": "06c44351357661a5345871b4edf46b5caaa9f83f008f3532ef42c4f8fc7c3899",
+      "byte_length": 228905,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "726c547b9b0d27969c75fd0ff4288da276553d7ed028c6d1d1390e09629e65eb",
+        "byte_length": 1048576
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "726c547b9b0d27969c75fd0ff4288da276553d7ed028c6d1d1390e09629e65eb",
+          "byte_length": 1048576,
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    {
+      "resource_path": "data/title/title00b.png",
+      "file": "title/title00b.png",
+      "sha256": "5d90ccdffbf0dc73ef105196f5b4910a521b39f8c1ef6ea61d43b489ba3e62b0",
+      "byte_length": 53025,
+      "source_encoding": "png",
+      "guard": {
+        "sha256": "e41409c257c473ea211582bdb1ff490c274bd2f1fb37830acb05029202177fe5",
+        "byte_length": 262144
+      },
+      "image": {
+        "width": 128,
+        "height": 512,
+        "mode": "RGBA",
+        "opaque": false,
+        "channel_quantum": 1
+      },
+      "image_guards": [
+        {
+          "sha256": "e41409c257c473ea211582bdb1ff490c274bd2f1fb37830acb05029202177fe5",
+          "byte_length": 262144,
+          "width": 128,
+          "height": 512
+        }
+      ]
+    }
+  ],
+  "dependencies": [],
+  "conflicts": []
+}
